@@ -2,7 +2,7 @@
 ====================================================
 
 C.D. Music Artists
-Website Version 5.3.0 RC1
+Website Version 5.4.0 RC1
 
 Datei:
 style.css
@@ -283,3 +283,9 @@ p {
 @media (max-width: 600px) {
   .artist-website-button { width: 100%; padding-inline: 16px; }
 }
+
+/* Services – scoped additions */
+.service-area{scroll-margin-top:110px}.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.service-card{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:clamp(22px,4vw,40px);background:linear-gradient(145deg,#222222,#121212);border:1px solid var(--color-border);border-radius:var(--radius-md)}.service-card h2,.service-card h3{margin:0}.service-card p{margin:0}.service-card .button{margin-top:auto;text-align:center}.service-number{color:var(--color-gold);font-size:.8rem;letter-spacing:.16em;font-weight:700}.service-list{list-style:none;padding:0;color:var(--color-text-light)}.service-list li{padding:6px 0 6px 20px;position:relative}.service-list li:before{content:'✓';position:absolute;left:0;color:var(--color-gold)}.service-page{padding-top:calc(var(--header-height) + 60px);padding-bottom:70px}.service-page h1{font-size:clamp(2.4rem,5vw,4.6rem);margin:14px 0 20px}.service-page .section-intro{max-width:850px;margin:0 auto 32px}.service-page .service-grid{margin:30px 0}.service-page .service-card h3{font-size:1.5rem}.service-cta{margin-top:32px;padding:30px;border:1px solid var(--color-gold);border-radius:var(--radius-md);text-align:center}.service-cta h2{font-size:1.8rem;margin-bottom:12px}.service-track{display:flex;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--color-border);flex-wrap:wrap}.service-track img{width:80px;height:80px;object-fit:cover;border-radius:8px}.service-track div{flex:1;min-width:160px}.service-track h3{font-size:1.2rem}.service-track p{margin:4px 0}.service-track a{color:var(--color-gold);text-decoration:underline}.service-back{color:var(--color-gold);display:inline-block;margin-bottom:24px}.service-page .button{white-space:normal;text-align:center}.service-page .service-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:850px){.service-page .service-grid.three{grid-template-columns:1fr}}@media(max-width:650px){.service-grid{grid-template-columns:1fr}.service-page{padding-top:120px}.service-card .button{width:100%}}
+
+/* Service visual design – 5.4 RC1 */
+.service-area .service-feature{padding:0;gap:0;overflow:hidden;border-color:#51432d;align-items:stretch;background:#151515}.service-art{display:flex;align-items:center;justify-content:center;min-height:180px;background:radial-gradient(ellipse at 50% 70%,#3b3020,#111 75%);border-bottom:1px solid #51432d}.service-art svg{width:min(85%,320px);height:auto}.service-body{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:clamp(22px,4vw,36px);flex:1}.service-body .service-list{width:100%;margin-bottom:14px}.service-body .service-list li{border-bottom:1px solid #292929}.service-body .button{margin-top:auto}.service-page>.container>.service-art{border:1px solid #51432d;border-radius:var(--radius-md);margin:24px 0}.service-page>.container>.service-art svg{max-width:360px}.service-area .service-feature:hover{border-color:var(--color-gold)}
