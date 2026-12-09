@@ -109,3 +109,25 @@ window.addEventListener("resize", handleViewportChange);
 updateHeaderState();
 updateActiveNavigation();
 handleViewportChange();
+
+/* CDMA 5.6.0 RC3 */
+(() => {
+  const formatter = new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Berlin',year:'numeric',month:'numeric',day:'numeric'});
+  function seasonFor(date) {
+    const parts = Object.fromEntries(formatter.formatToParts(date).map(p=>[p.type,p.value]));
+    const month=Number(parts.month), day=Number(parts.day);
+    return {season:month===12 && day>=12?'christmas':month===1 && day===1?'newyear':'normal',year:parts.year};
+  }
+  function update() {
+    const {season,year}=seasonFor(new Date());
+    const de=document.documentElement.lang.toLowerCase().startsWith('de');
+    document.documentElement.dataset.cdmaSeason=season;
+    let greeting=document.querySelector('.cdma-season');
+    if(!greeting && document.querySelector('.site-footer')) { greeting=document.createElement('div'); greeting.className='cdma-season cdma-season-secondary'; greeting.hidden=true; greeting.innerHTML='<strong></strong><small></small>'; document.querySelector('.site-footer').prepend(greeting); }
+    if(!greeting)return;
+    greeting.hidden=season==='normal';
+    greeting.querySelector('strong').textContent=season==='christmas'?(de?'Frohe Weihnachten!':'Merry Christmas!'):season==='newyear'?(de?'Ein frohes neues Jahr '+year+'!':'Happy New Year '+year+'!'):'';
+    greeting.querySelector('small').textContent=season==='normal'?'':(de?'wünscht C.D. Music Artists':'Best wishes from C.D. Music Artists');
+  }
+  update(); setInterval(update,30000); document.addEventListener('visibilitychange',update);
+})();
