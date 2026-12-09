@@ -1,13 +1,204 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/</loc></url>
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/de/</loc></url>
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/music-licensing.html</loc></url>
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/de/music-licensing.html</loc></url>
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/legal-notice.html</loc></url>
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/privacy-policy.html</loc></url>
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/de/impressum.html</loc></url>
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/de/datenschutz.html</loc></url>
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/casting.html</loc></url>
-  <url><loc>https://c-d-music-artists.github.io/cdmusicartists/de/casting.html</loc></url>
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/stories/mission-k2-18b.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/stories/mission-k2-18b.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/stories/mission-k2-18b.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/stories/mission-k2-18b.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/stories/mission-k2-18b.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/stories/mission-k2-18b.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/stories/mission-k2-18b.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/stories/mission-k2-18b.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/legal-notice.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/legal-notice.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/impressum.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/legal-notice.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/impressum.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/legal-notice.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/impressum.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/legal-notice.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/privacy-policy.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/privacy-policy.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/datenschutz.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/privacy-policy.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/datenschutz.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/privacy-policy.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/datenschutz.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/privacy-policy.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/stories/be-rich-classic.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/stories/be-rich-classic.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/stories/be-rich-classic.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/stories/be-rich-classic.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/stories/be-rich-classic.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/stories/be-rich-classic.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/stories/be-rich-classic.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/stories/be-rich-classic.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/biography.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/biography.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/biography.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/biography.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/biography.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/biography.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/biography.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/biography.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/stories/vaelira-cyravon.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/stories/vaelira-cyravon.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/stories/vaelira-cyravon.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/stories/vaelira-cyravon.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/stories/vaelira-cyravon.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/stories/vaelira-cyravon.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/stories/vaelira-cyravon.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/stories/vaelira-cyravon.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/lyrics/be-rich.html</loc>
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/lyrics/colourful-life.html</loc>
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/lyrics/under-two-moons.html</loc>
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/lyrics/the-prophecy.html</loc>
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/lyrics/on-my-way.html</loc>
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/lyrics/be-rich-classic.html</loc>
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/lyrics/fade-to-black.html</loc>
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/releases/be-a-star.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-a-star.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/be-a-star.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-a-star.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/releases/be-a-star.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-a-star.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/be-a-star.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-a-star.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/releases/fade-to-black.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/fade-to-black.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/fade-to-black.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/fade-to-black.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/releases/fade-to-black.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/fade-to-black.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/fade-to-black.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/fade-to-black.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/releases/be-rich-classic.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-rich-classic.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/be-rich-classic.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-rich-classic.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/releases/be-rich-classic.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-rich-classic.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/be-rich-classic.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-rich-classic.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/releases/on-my-way.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/on-my-way.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/on-my-way.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/on-my-way.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/releases/on-my-way.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/on-my-way.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/on-my-way.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/on-my-way.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/releases/the-prophecy.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/the-prophecy.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/the-prophecy.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/the-prophecy.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/releases/the-prophecy.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/the-prophecy.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/the-prophecy.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/the-prophecy.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/releases/under-two-moons.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/under-two-moons.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/under-two-moons.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/under-two-moons.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/releases/under-two-moons.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/under-two-moons.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/under-two-moons.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/under-two-moons.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/releases/colourful-life.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/colourful-life.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/colourful-life.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/colourful-life.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/releases/colourful-life.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/colourful-life.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/colourful-life.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/colourful-life.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/releases/be-rich.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-rich.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/be-rich.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-rich.html" />
+    </url>
+    <url>
+        <loc>https://c-d-music-artists.github.io/ROC-Man/de/releases/be-rich.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-rich.html" />
+        <xhtml:link rel="alternate" hreflang="de" href="https://c-d-music-artists.github.io/ROC-Man/de/releases/be-rich.html" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://c-d-music-artists.github.io/ROC-Man/releases/be-rich.html" />
+    </url>
 </urlset>
