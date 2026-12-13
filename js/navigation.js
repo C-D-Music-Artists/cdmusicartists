@@ -110,24 +110,5 @@ updateHeaderState();
 updateActiveNavigation();
 handleViewportChange();
 
-/* CDMA 5.6.0 RC3 */
-(() => {
-  const formatter = new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Berlin',year:'numeric',month:'numeric',day:'numeric'});
-  function seasonFor(date) {
-    const parts = Object.fromEntries(formatter.formatToParts(date).map(p=>[p.type,p.value]));
-    const month=Number(parts.month), day=Number(parts.day);
-    return {season:month===12 && day>=12?'christmas':month===1 && day===1?'newyear':'normal',year:parts.year};
-  }
-  function update() {
-    const {season,year}=seasonFor(new Date());
-    const de=document.documentElement.lang.toLowerCase().startsWith('de');
-    document.documentElement.dataset.cdmaSeason=season;
-    let greeting=document.querySelector('.cdma-season');
-    if(!greeting && document.querySelector('.site-footer')) { greeting=document.createElement('div'); greeting.className='cdma-season cdma-season-secondary'; greeting.hidden=true; greeting.innerHTML='<strong></strong><small></small>'; document.querySelector('.site-footer').prepend(greeting); }
-    if(!greeting)return;
-    greeting.hidden=season==='normal';
-    greeting.querySelector('strong').textContent=season==='christmas'?(de?'Frohe Weihnachten!':'Merry Christmas!'):season==='newyear'?(de?'Ein frohes neues Jahr '+year+'!':'Happy New Year '+year+'!'):'';
-    greeting.querySelector('small').textContent=season==='normal'?'':(de?'wünscht C.D. Music Artists':'Best wishes from C.D. Music Artists');
-  }
-  update(); setInterval(update,30000); document.addEventListener('visibilitychange',update);
-})();
+
+(()=>{const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',year:'numeric',month:'numeric',day:'numeric'});function update(){const p=Object.fromEntries(fmt.formatToParts(new Date()).map(x=>[x.type,x.value]));const m=+p.month,d=+p.day,y=+p.year,de=document.documentElement.lang==='de';let k='normal',t='';if(m===12){if(d<=23){k='advent';t=de?'Eine schöne Adventszeit.':'Enjoy the festive season.'}else if(d<=26){k='christmas';t=de?'Frohe Weihnachten!':'Merry Christmas!'}else if(d<=30){k='winter'}else{k='silvester';t=de?'Frohes neues Jahr!':'Happy New Year!'}}else if(m===1&&d<=6){k='newyear';t=de?`Alles Gute für ${y}!`:`Best wishes for ${y}!`}document.documentElement.dataset.cdmaSeason=k;const el=document.querySelector('.cdma-season');if(el){el.hidden=k==='normal';el.querySelector('strong').textContent=t;el.querySelector('.stars').textContent=k==='silvester'||k==='newyear'?'✦ ✧ ✦':'✦ ❄ ✧';}}update();setInterval(update,30000);document.addEventListener('visibilitychange',update);})();

@@ -1,0 +1,1 @@
+Update in vorhandenes CDMA-Repository entpacken und Dateien ersetzen. Vorhandene images-Ordner und sonstige Dateien nicht löschen. Kein vollständiges Standalone-Backup. Danach GitHub Desktop Commit und Push.
