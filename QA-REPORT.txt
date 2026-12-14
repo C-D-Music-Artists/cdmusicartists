@@ -1,6 +1,2 @@
-CDMA 5.6.0 RC12
-Base: RC11 update archive, all 32 entries retained.
-DE/EN homepage showcase redesigned; original screenshot and both QR graphics retained.
-Static checks: homepage links, local showcase assets, ZIP integrity.
-Original website image assets outside RC11 archive are not included; retain existing images directory.
-No live deployment or visual browser test performed.
+CDMA 5.6.0 RC13
+Base: RC12. Original uploaded Christmas gameplay screenshot replaces images/apps/roc-doku.webp without editing. Shared by DE/EN homepage and Digital Apps pages. All other layout and functions retained. Image decoding and ZIP integrity checked. Existing external-to-package website assets must be retained. No browser or live deployment test.
