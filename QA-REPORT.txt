@@ -1,43 +1,6 @@
-CDMA 5.6.0 RC10 – Updatepaket
-Basis: RC8 Startseiten, RC9 Licensing, bereitgestellte CSS/JS/Rechtstexte.
-ROC-Doku Datenschutz anhand App 0.3.7 geprüft; keine Rechtsberatung.
-Sitemap neu für CDMA, da Upload ROC-Man-Sitemap war.
-Saison: Europe/Berlin, jährlich.
-Bestehende Bildordner NICHT löschen. Folgende Referenzen fehlen im Updatepaket und müssen im bestehenden Repository vorhanden sein:
-../images/artist/roc-man.png
-../images/casting/casting-poster.png
-../images/catalogue/be-a-star.webp
-../images/catalogue/be-rich-classic.webp
-../images/catalogue/be-rich.webp
-../images/catalogue/colourful-life.webp
-../images/catalogue/fade-to-black.webp
-../images/catalogue/on-my-way.webp
-../images/catalogue/the-prophecy.webp
-../images/catalogue/under-two-moons.webp
-../images/hero/hero-background.png
-../images/releases/be-rich-classic.png
-../images/releases/fade-to-black.png
-../images/releases/on-my-way.png
-../images/studio/mastering.webp
-../images/studio/precision-mixing.webp
-../images/studio/recording.webp
-../images/studio/sync-licensing.webp
-images/artist/roc-man.png
-images/casting/casting-poster.png
-images/catalogue/be-a-star.webp
-images/catalogue/be-rich-classic.webp
-images/catalogue/be-rich.webp
-images/catalogue/colourful-life.webp
-images/catalogue/fade-to-black.webp
-images/catalogue/on-my-way.webp
-images/catalogue/the-prophecy.webp
-images/catalogue/under-two-moons.webp
-images/hero/hero-background.png
-images/releases/be-rich-classic.png
-images/releases/fade-to-black.png
-images/releases/on-my-way.png
-images/studio/mastering.webp
-images/studio/precision-mixing.webp
-images/studio/recording.webp
-images/studio/sync-licensing.webp
-Browser-/Live-Test nicht durchgeführt. Screenshot aus Upload, Browserränder beschnitten.
+CDMA 5.6.0 RC12
+Base: RC11 update archive, all 32 entries retained.
+DE/EN homepage showcase redesigned; original screenshot and both QR graphics retained.
+Static checks: homepage links, local showcase assets, ZIP integrity.
+Original website image assets outside RC11 archive are not included; retain existing images directory.
+No live deployment or visual browser test performed.
